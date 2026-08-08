@@ -1,0 +1,12 @@
+body{
+    background-color: brown;
+}
+h2{
+    color: cornsilk;
+    text-decoration: overline;
+}
+
+h4{
+    font-size: small;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
